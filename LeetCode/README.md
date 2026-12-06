@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 3 | 3 | 0 | 0 |
+| 4 | 4 | 0 | 0 |
 
 ## Activity
 
@@ -15,18 +15,18 @@ Contains topicwise list of solved problems.
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-06 | 3 |
+| 2026-12-06 | 4 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Math | 2 | 67% |
-| Array | 1 | 33% |
-| Bit Manipulation | 1 | 33% |
-| Hash Table | 1 | 33% |
-| Simulation | 1 | 33% |
-| String | 1 | 33% |
+| Math | 3 | 75% |
+| Array | 1 | 25% |
+| Bit Manipulation | 1 | 25% |
+| Hash Table | 1 | 25% |
+| Simulation | 1 | 25% |
+| String | 1 | 25% |
 
 ## Topics
 
@@ -35,7 +35,7 @@ Contains topicwise list of solved problems.
 | [Array](Topics/array/) | 1 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 1 |
 | [Hash Table](Topics/hash-table/) | 1 |
-| [Math](Topics/math/) | 2 |
+| [Math](Topics/math/) | 3 |
 | [Simulation](Topics/simulation/) | 1 |
 | [String](Topics/string/) | 1 |
 <!---LeetHub Summary End-->
