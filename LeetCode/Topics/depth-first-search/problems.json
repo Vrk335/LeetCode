@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "depth-first-search",
+    "name": "Depth-First Search",
+    "tagId": "21"
+  },
+  "updatedAt": "2026-12-06T07:53:12.987Z",
+  "problems": [
+    {
+      "frontendId": "2097",
+      "title": "Valid Arrangement of Pairs",
+      "slug": "valid-arrangement-of-pairs",
+      "problemName": "2097-valid-arrangement-of-pairs",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-arrangement-of-pairs/",
+      "folderPath": "LeetCode/2097-valid-arrangement-of-pairs/",
+      "readmePath": "LeetCode/2097-valid-arrangement-of-pairs/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2097-valid-arrangement-of-pairs.java",
+          "path": "LeetCode/2097-valid-arrangement-of-pairs/2097-valid-arrangement-of-pairs.java",
+          "sha": "18ce807875511876b3f312fcb8da3e92e6dd94ae",
+          "lastSyncedAt": "2026-12-06T07:53:12.987Z"
+        }
+      ]
+    }
+  ]
+}
