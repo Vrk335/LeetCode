@@ -5,8 +5,28 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-06T07:29:35.998Z",
+  "updatedAt": "2026-12-06T08:14:51.064Z",
   "problems": [
+    {
+      "frontendId": "13",
+      "title": "Roman to Integer",
+      "slug": "roman-to-integer",
+      "problemName": "0013-roman-to-integer",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/roman-to-integer/",
+      "folderPath": "LeetCode/0013-roman-to-integer/",
+      "readmePath": "LeetCode/0013-roman-to-integer/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0013-roman-to-integer.java",
+          "path": "LeetCode/0013-roman-to-integer/0013-roman-to-integer.java",
+          "sha": "4595abe0316e072d6dbd990b21bc6b37cce17fcf",
+          "lastSyncedAt": "2026-12-06T08:14:51.064Z"
+        }
+      ]
+    },
     {
       "frontendId": "412",
       "title": "Fizz Buzz",
