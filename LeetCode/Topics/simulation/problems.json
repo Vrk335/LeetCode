@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "simulation",
+    "name": "Simulation",
+    "tagId": "61055"
+  },
+  "updatedAt": "2026-12-06T07:18:56.719Z",
+  "problems": [
+    {
+      "frontendId": "412",
+      "title": "Fizz Buzz",
+      "slug": "fizz-buzz",
+      "problemName": "0412-fizz-buzz",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/fizz-buzz/",
+      "folderPath": "LeetCode/0412-fizz-buzz/",
+      "readmePath": "LeetCode/0412-fizz-buzz/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0412-fizz-buzz.java",
+          "path": "LeetCode/0412-fizz-buzz/0412-fizz-buzz.java",
+          "sha": "74fe85e772f2cbb5cf07641588a97c165e86306b",
+          "lastSyncedAt": "2026-12-06T07:18:56.719Z"
+        }
+      ]
+    }
+  ]
+}
