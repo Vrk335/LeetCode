@@ -2,8 +2,30 @@
   "version": 1,
   "topic": {
     "slug": "array",
-    "name": "Array"
+    "name": "Array",
+    "tagId": "5"
   },
-  "updatedAt": "2026-12-06T06:16:42.969Z",
-  "problems": []
+  "updatedAt": "2026-12-06T06:37:32.844Z",
+  "problems": [
+    {
+      "frontendId": "1",
+      "title": "Two Sum",
+      "slug": "two-sum",
+      "problemName": "0001-two-sum",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/two-sum/",
+      "folderPath": "LeetCode/0001-two-sum/",
+      "readmePath": "LeetCode/0001-two-sum/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0001-two-sum.java",
+          "path": "LeetCode/0001-two-sum/0001-two-sum.java",
+          "sha": "11c87dd99b3bd177fe54e61db956fb2d0e105200",
+          "lastSyncedAt": "2026-12-06T06:37:32.844Z"
+        }
+      ]
+    }
+  ]
 }
