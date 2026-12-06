@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-06T07:28:31.091Z",
+  "updatedAt": "2026-12-06T07:29:31.716Z",
   "problems": [
     {
       "frontendId": "1342",
@@ -23,7 +23,7 @@
           "filename": "1342-number-of-steps-to-reduce-a-number-to-zero.java",
           "path": "LeetCode/1342-number-of-steps-to-reduce-a-number-to-zero/1342-number-of-steps-to-reduce-a-number-to-zero.java",
           "sha": "753bf2bd5a32366b5ef2dde09f0aba371441bd2d",
-          "lastSyncedAt": "2026-12-06T07:28:31.091Z"
+          "lastSyncedAt": "2026-12-06T07:29:31.716Z"
         }
       ]
     }
