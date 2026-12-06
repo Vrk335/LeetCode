@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-06T07:18:56.719Z",
+  "updatedAt": "2026-12-06T07:29:35.998Z",
   "problems": [
     {
       "frontendId": "412",
@@ -23,7 +23,7 @@
           "filename": "0412-fizz-buzz.java",
           "path": "LeetCode/0412-fizz-buzz/0412-fizz-buzz.java",
           "sha": "74fe85e772f2cbb5cf07641588a97c165e86306b",
-          "lastSyncedAt": "2026-12-06T07:18:56.719Z"
+          "lastSyncedAt": "2026-12-06T07:29:35.998Z"
         }
       ]
     }
