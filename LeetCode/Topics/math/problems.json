@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-06T07:18:56.719Z",
+  "updatedAt": "2026-12-06T07:28:31.091Z",
   "problems": [
     {
       "frontendId": "412",
@@ -24,6 +24,26 @@
           "path": "LeetCode/0412-fizz-buzz/0412-fizz-buzz.java",
           "sha": "74fe85e772f2cbb5cf07641588a97c165e86306b",
           "lastSyncedAt": "2026-12-06T07:18:56.719Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1342",
+      "title": "Number of Steps to Reduce a Number to Zero",
+      "slug": "number-of-steps-to-reduce-a-number-to-zero",
+      "problemName": "1342-number-of-steps-to-reduce-a-number-to-zero",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/",
+      "folderPath": "LeetCode/1342-number-of-steps-to-reduce-a-number-to-zero/",
+      "readmePath": "LeetCode/1342-number-of-steps-to-reduce-a-number-to-zero/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1342-number-of-steps-to-reduce-a-number-to-zero.java",
+          "path": "LeetCode/1342-number-of-steps-to-reduce-a-number-to-zero/1342-number-of-steps-to-reduce-a-number-to-zero.java",
+          "sha": "753bf2bd5a32366b5ef2dde09f0aba371441bd2d",
+          "lastSyncedAt": "2026-12-06T07:28:31.091Z"
         }
       ]
     }
