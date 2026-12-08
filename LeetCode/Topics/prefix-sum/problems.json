@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "prefix-sum",
+    "name": "Prefix Sum",
+    "tagId": "61068"
+  },
+  "updatedAt": "2026-12-08T05:41:27.345Z",
+  "problems": [
+    {
+      "frontendId": "2256",
+      "title": "Minimum Average Difference",
+      "slug": "minimum-average-difference",
+      "problemName": "2256-minimum-average-difference",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-average-difference/",
+      "folderPath": "LeetCode/2256-minimum-average-difference/",
+      "readmePath": "LeetCode/2256-minimum-average-difference/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2256-minimum-average-difference.java",
+          "path": "LeetCode/2256-minimum-average-difference/2256-minimum-average-difference.java",
+          "sha": "9e48a558aa185267859204089ccdcd61c6d0601b",
+          "lastSyncedAt": "2026-12-08T05:41:27.345Z"
+        }
+      ]
+    }
+  ]
+}
