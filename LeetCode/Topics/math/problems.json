@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-06T08:14:59.006Z",
+  "updatedAt": "2026-12-08T05:45:41.567Z",
   "problems": [
     {
       "frontendId": "9",
@@ -84,6 +84,26 @@
           "path": "LeetCode/1342-number-of-steps-to-reduce-a-number-to-zero/1342-number-of-steps-to-reduce-a-number-to-zero.java",
           "sha": "753bf2bd5a32366b5ef2dde09f0aba371441bd2d",
           "lastSyncedAt": "2026-12-06T07:29:31.716Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2485",
+      "title": "Find the Pivot Integer",
+      "slug": "find-the-pivot-integer",
+      "problemName": "2485-find-the-pivot-integer",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-pivot-integer/",
+      "folderPath": "LeetCode/2485-find-the-pivot-integer/",
+      "readmePath": "LeetCode/2485-find-the-pivot-integer/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2485-find-the-pivot-integer.java",
+          "path": "LeetCode/2485-find-the-pivot-integer/2485-find-the-pivot-integer.java",
+          "sha": "f836b277ee0ad1a51e35dc8ee9cccdcc4c87f1b4",
+          "lastSyncedAt": "2026-12-08T05:45:41.567Z"
         }
       ]
     }
