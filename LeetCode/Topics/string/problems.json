@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-06T08:14:59.006Z",
+  "updatedAt": "2026-12-11T08:09:47.727Z",
   "problems": [
     {
       "frontendId": "13",
@@ -44,6 +44,26 @@
           "path": "LeetCode/0412-fizz-buzz/0412-fizz-buzz.java",
           "sha": "74fe85e772f2cbb5cf07641588a97c165e86306b",
           "lastSyncedAt": "2026-12-06T07:29:35.998Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3983",
+      "title": "Subsequence After One Replacement",
+      "slug": "subsequence-after-one-replacement",
+      "problemName": "3983-subsequence-after-one-replacement",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/subsequence-after-one-replacement/",
+      "folderPath": "LeetCode/3983-subsequence-after-one-replacement/",
+      "readmePath": "LeetCode/3983-subsequence-after-one-replacement/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3983-subsequence-after-one-replacement.java",
+          "path": "LeetCode/3983-subsequence-after-one-replacement/3983-subsequence-after-one-replacement.java",
+          "sha": "28e46642d4389863eefd0e0245ed97da4d6b7cb0",
+          "lastSyncedAt": "2026-12-11T08:09:47.727Z"
         }
       ]
     }
