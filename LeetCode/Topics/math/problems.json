@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-14T05:14:15.427Z",
+  "updatedAt": "2026-12-14T05:17:27.083Z",
   "problems": [
     {
       "frontendId": "9",
@@ -84,6 +84,26 @@
           "path": "LeetCode/0412-fizz-buzz/0412-fizz-buzz.java",
           "sha": "74fe85e772f2cbb5cf07641588a97c165e86306b",
           "lastSyncedAt": "2026-12-06T07:29:35.998Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "728",
+      "title": "Self Dividing Numbers",
+      "slug": "self-dividing-numbers",
+      "problemName": "0728-self-dividing-numbers",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/self-dividing-numbers/",
+      "folderPath": "LeetCode/0728-self-dividing-numbers/",
+      "readmePath": "LeetCode/0728-self-dividing-numbers/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0728-self-dividing-numbers.java",
+          "path": "LeetCode/0728-self-dividing-numbers/0728-self-dividing-numbers.java",
+          "sha": "31eb6883d451380f7fca26a5d6b5bb5dd96b2db4",
+          "lastSyncedAt": "2026-12-14T05:17:27.083Z"
         }
       ]
     },
