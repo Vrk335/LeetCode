@@ -5,13 +5,13 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 13 | 9 | 3 | 1 |
+| 14 | 9 | 4 | 1 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 1 days | 4 |
+| 1 days | 1 days | 5 |
 
 | Date | Problems |
 | --- | ---: |
@@ -19,30 +19,32 @@ Contains topicwise list of solved problems.
 | 2026-12-08 | 3 |
 | 2026-12-11 | 1 |
 | 2026-12-14 | 4 |
+| 2026-12-17 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Math | 8 | 62% |
-| Array | 4 | 31% |
-| String | 3 | 23% |
-| Hash Table | 2 | 15% |
-| Prefix Sum | 2 | 15% |
-| Bit Manipulation | 1 | 8% |
-| Dynamic Programming | 1 | 8% |
-| Matrix | 1 | 8% |
-| Simulation | 1 | 8% |
-| Sorting | 1 | 8% |
+| Math | 8 | 57% |
+| Array | 5 | 36% |
+| String | 3 | 21% |
+| Hash Table | 2 | 14% |
+| Prefix Sum | 2 | 14% |
+| Bit Manipulation | 1 | 7% |
+| Dynamic Programming | 1 | 7% |
+| Enumeration | 1 | 7% |
+| Matrix | 1 | 7% |
+| Simulation | 1 | 7% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 5 |
+| [Array](Topics/array/) | 6 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 1 |
 | [Depth-First Search](Topics/depth-first-search/) | 1 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 1 |
+| [Enumeration](Topics/enumeration/) | 1 |
 | [graph](Topics/graph/) | 0 |
 | [Hash Table](Topics/hash-table/) | 2 |
 | [Math](Topics/math/) | 8 |
