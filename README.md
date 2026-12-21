@@ -5,7 +5,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 31 | 14 | 11 | 6 |
+| 32 | 14 | 11 | 7 |
 
 ## Activity
 
@@ -20,16 +20,16 @@
 | 2026-12-11 | 1 |
 | 2026-12-14 | 5 |
 | 2026-12-17 | 1 |
-| 2026-12-21 | 15 |
+| 2026-12-21 | 16 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Math | 20 | 65% |
-| Array | 12 | 39% |
+| Math | 21 | 66% |
+| Array | 12 | 38% |
 | Bit Manipulation | 5 | 16% |
-| Dynamic Programming | 4 | 13% |
+| Dynamic Programming | 5 | 16% |
 | Geometry | 4 | 13% |
 | Hash Table | 4 | 13% |
 | String | 4 | 13% |
@@ -47,7 +47,7 @@
 | [Combinatorics](Topics/combinatorics/) | 1 |
 | [Depth-First Search](Topics/depth-first-search/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 1 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 3 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 4 |
 | [Enumeration](Topics/enumeration/) | 2 |
 | [Euclidean Algorithm](Topics/euclidean-algorithm/) | 1 |
 | [Eulerian Circuit](Topics/eulerian-circuit/) | 1 |
@@ -56,7 +56,7 @@
 | [Graph Theory](Topics/graph/) | 1 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Hash Table](Topics/hash-table/) | 4 |
-| [Math](Topics/math/) | 20 |
+| [Math](Topics/math/) | 21 |
 | [Matrix](Topics/matrix/) | 2 |
 | [Number Theory](Topics/number-theory/) | 2 |
 | [Pigeonhole Principle](Topics/pigeonhole-principle/) | 1 |
@@ -64,7 +64,7 @@
 | [Prefix Sum](Topics/prefix-sum/) | 2 |
 | [Primality Test](Topics/primality-test/) | 2 |
 | [Prime Number Sieve](Topics/prime-number-sieve/) | 2 |
-| [Recursion](Topics/recursion/) | 1 |
+| [Recursion](Topics/recursion/) | 2 |
 | [Semi-Eulerian Graph](Topics/semi-eulerian-graph/) | 1 |
 | [Sieve Theory](Topics/sieve-theory/) | 2 |
 | [Simulation](Topics/simulation/) | 1 |
