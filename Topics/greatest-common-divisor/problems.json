@@ -5,7 +5,7 @@
     "name": "Greatest Common Divisor",
     "tagId": "98781"
   },
-  "updatedAt": "2026-12-21T10:53:40.378Z",
+  "updatedAt": "2026-12-21T11:18:13.947Z",
   "problems": [
     {
       "frontendId": "149",
@@ -24,6 +24,26 @@
           "path": "0149-max-points-on-a-line/0149-max-points-on-a-line.java",
           "sha": "f943e0e1a15237c87f6541a563787d2827e979df",
           "lastSyncedAt": "2026-12-21T10:53:40.378Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "858",
+      "title": "Mirror Reflection",
+      "slug": "mirror-reflection",
+      "problemName": "0858-mirror-reflection",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/mirror-reflection/",
+      "folderPath": "0858-mirror-reflection/",
+      "readmePath": "0858-mirror-reflection/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0858-mirror-reflection.java",
+          "path": "0858-mirror-reflection/0858-mirror-reflection.java",
+          "sha": "13ad312d97091496bba2190f80c3292767da4a8d",
+          "lastSyncedAt": "2026-12-21T11:18:13.947Z"
         }
       ]
     }
