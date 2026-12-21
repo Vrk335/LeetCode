@@ -5,7 +5,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 25 | 12 | 8 | 5 |
+| 26 | 12 | 8 | 6 |
 
 ## Activity
 
@@ -20,19 +20,19 @@
 | 2026-12-11 | 1 |
 | 2026-12-14 | 5 |
 | 2026-12-17 | 1 |
-| 2026-12-21 | 9 |
+| 2026-12-21 | 10 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Math | 16 | 64% |
-| Array | 10 | 40% |
-| Dynamic Programming | 4 | 16% |
-| String | 4 | 16% |
-| Hash Table | 3 | 12% |
+| Math | 17 | 65% |
+| Array | 11 | 42% |
+| Dynamic Programming | 4 | 15% |
+| Hash Table | 4 | 15% |
+| String | 4 | 15% |
+| Geometry | 3 | 12% |
 | Enumeration | 2 | 8% |
-| Geometry | 2 | 8% |
 | Matrix | 2 | 8% |
 | Number Theory | 2 | 8% |
 | Prefix Sum | 2 | 8% |
@@ -41,21 +41,24 @@
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 10 |
+| [Array](Topics/array/) | 11 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 1 |
 | [Combinatorics](Topics/combinatorics/) | 1 |
 | [Depth-First Search](Topics/depth-first-search/) | 1 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 3 |
 | [Enumeration](Topics/enumeration/) | 2 |
+| [Euclidean Algorithm](Topics/euclidean-algorithm/) | 1 |
 | [Eulerian Circuit](Topics/eulerian-circuit/) | 1 |
 | [Eulerian Path](Topics/eulerian-path/) | 1 |
-| [Geometry](Topics/geometry/) | 2 |
+| [Geometry](Topics/geometry/) | 3 |
 | [Graph Theory](Topics/graph/) | 1 |
-| [Hash Table](Topics/hash-table/) | 3 |
-| [Math](Topics/math/) | 16 |
+| [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
+| [Hash Table](Topics/hash-table/) | 4 |
+| [Math](Topics/math/) | 17 |
 | [Matrix](Topics/matrix/) | 2 |
 | [Number Theory](Topics/number-theory/) | 2 |
 | [Pigeonhole Principle](Topics/pigeonhole-principle/) | 1 |
+| [Polygons](Topics/polygons/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 2 |
 | [Primality Test](Topics/primality-test/) | 2 |
 | [Prime Number Sieve](Topics/prime-number-sieve/) | 2 |
