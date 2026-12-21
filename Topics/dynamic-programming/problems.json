@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-21T10:43:43.720Z",
+  "updatedAt": "2026-12-21T11:12:38.714Z",
   "problems": [
     {
       "frontendId": "118",
@@ -24,6 +24,26 @@
           "path": "0118-pascals-triangle/0118-pascals-triangle.java",
           "sha": "f71063c40900d027afdd9402fd83b73f51103b26",
           "lastSyncedAt": "2026-12-21T10:42:27.257Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "233",
+      "title": "Number of Digit One",
+      "slug": "number-of-digit-one",
+      "problemName": "0233-number-of-digit-one",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-digit-one/",
+      "folderPath": "0233-number-of-digit-one/",
+      "readmePath": "0233-number-of-digit-one/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0233-number-of-digit-one.java",
+          "path": "0233-number-of-digit-one/0233-number-of-digit-one.java",
+          "sha": "8f564eddc5fffca729aa49abb43f0a51473a11d8",
+          "lastSyncedAt": "2026-12-21T11:12:38.714Z"
         }
       ]
     },
