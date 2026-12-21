@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T05:12:41.316Z",
+  "updatedAt": "2026-12-21T05:12:49.902Z",
   "problems": [
     {
       "frontendId": "1502",
@@ -44,6 +44,26 @@
           "path": "LeetCode/2088-count-fertile-pyramids-in-a-land/2088-count-fertile-pyramids-in-a-land.java",
           "sha": "d91ca299065fba904adf5adda4c69165d5bb3528",
           "lastSyncedAt": "2026-12-21T05:12:08.134Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2256",
+      "title": "Minimum Average Difference",
+      "slug": "minimum-average-difference",
+      "problemName": "2256-minimum-average-difference",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-average-difference/",
+      "folderPath": "2256-minimum-average-difference/",
+      "readmePath": "2256-minimum-average-difference/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2256-minimum-average-difference.java",
+          "path": "LeetCode/2256-minimum-average-difference/2256-minimum-average-difference.java",
+          "sha": "9e48a558aa185267859204089ccdcd61c6d0601b",
+          "lastSyncedAt": "2026-12-21T05:12:49.902Z"
         }
       ]
     },
