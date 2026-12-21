@@ -5,7 +5,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 29 | 14 | 9 | 6 |
+| 30 | 14 | 10 | 6 |
 
 ## Activity
 
@@ -20,19 +20,19 @@
 | 2026-12-11 | 1 |
 | 2026-12-14 | 5 |
 | 2026-12-17 | 1 |
-| 2026-12-21 | 13 |
+| 2026-12-21 | 14 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Math | 18 | 62% |
-| Array | 12 | 41% |
-| Dynamic Programming | 4 | 14% |
-| Geometry | 4 | 14% |
-| Hash Table | 4 | 14% |
-| String | 4 | 14% |
-| Bit Manipulation | 3 | 10% |
+| Math | 19 | 63% |
+| Array | 12 | 40% |
+| Bit Manipulation | 4 | 13% |
+| Dynamic Programming | 4 | 13% |
+| Geometry | 4 | 13% |
+| Hash Table | 4 | 13% |
+| String | 4 | 13% |
 | Enumeration | 2 | 7% |
 | Matrix | 2 | 7% |
 | Number Theory | 2 | 7% |
@@ -42,7 +42,7 @@
 | Topic | Problems |
 | --- | ---: |
 | [Array](Topics/array/) | 12 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 3 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 4 |
 | [Combinatorics](Topics/combinatorics/) | 1 |
 | [Depth-First Search](Topics/depth-first-search/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 1 |
@@ -55,7 +55,7 @@
 | [Graph Theory](Topics/graph/) | 1 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Hash Table](Topics/hash-table/) | 4 |
-| [Math](Topics/math/) | 18 |
+| [Math](Topics/math/) | 19 |
 | [Matrix](Topics/matrix/) | 2 |
 | [Number Theory](Topics/number-theory/) | 2 |
 | [Pigeonhole Principle](Topics/pigeonhole-principle/) | 1 |
