@@ -5,7 +5,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 37 | 14 | 16 | 7 |
+| 38 | 14 | 17 | 7 |
 
 ## Activity
 
@@ -20,18 +20,18 @@
 | 2026-12-11 | 1 |
 | 2026-12-14 | 5 |
 | 2026-12-17 | 1 |
-| 2026-12-21 | 21 |
+| 2026-12-21 | 22 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Math | 23 | 62% |
-| Array | 14 | 38% |
-| Bit Manipulation | 6 | 16% |
+| Math | 23 | 61% |
+| Array | 15 | 39% |
+| Bit Manipulation | 7 | 18% |
 | Geometry | 6 | 16% |
-| Dynamic Programming | 5 | 14% |
-| Hash Table | 5 | 14% |
+| Dynamic Programming | 5 | 13% |
+| Hash Table | 5 | 13% |
 | String | 4 | 11% |
 | Number Theory | 3 | 8% |
 | Backtracking | 2 | 5% |
@@ -41,9 +41,9 @@
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 14 |
+| [Array](Topics/array/) | 15 |
 | [Backtracking](Topics/backtracking/) | 2 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 6 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 7 |
 | [Combinatorics](Topics/combinatorics/) | 1 |
 | [Depth-First Search](Topics/depth-first-search/) | 1 |
 | [Design](Topics/design/) | 1 |
