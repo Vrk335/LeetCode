@@ -5,7 +5,7 @@
     "name": "Number Theory",
     "tagId": "61067"
   },
-  "updatedAt": "2026-12-21T10:48:09.866Z",
+  "updatedAt": "2026-12-21T11:18:13.947Z",
   "problems": [
     {
       "frontendId": "204",
@@ -24,6 +24,26 @@
           "path": "0204-count-primes/0204-count-primes.java",
           "sha": "30ede800d7c886fddd447cb86f4d25b2192eea75",
           "lastSyncedAt": "2026-12-21T10:46:09.560Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "858",
+      "title": "Mirror Reflection",
+      "slug": "mirror-reflection",
+      "problemName": "0858-mirror-reflection",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/mirror-reflection/",
+      "folderPath": "0858-mirror-reflection/",
+      "readmePath": "0858-mirror-reflection/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0858-mirror-reflection.java",
+          "path": "0858-mirror-reflection/0858-mirror-reflection.java",
+          "sha": "13ad312d97091496bba2190f80c3292767da4a8d",
+          "lastSyncedAt": "2026-12-21T11:18:13.947Z"
         }
       ]
     },
