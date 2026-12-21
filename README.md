@@ -5,7 +5,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 38 | 14 | 17 | 7 |
+| 39 | 14 | 18 | 7 |
 
 ## Activity
 
@@ -20,30 +20,30 @@
 | 2026-12-11 | 1 |
 | 2026-12-14 | 5 |
 | 2026-12-17 | 1 |
-| 2026-12-21 | 22 |
+| 2026-12-21 | 23 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Math | 23 | 61% |
-| Array | 15 | 39% |
-| Bit Manipulation | 7 | 18% |
-| Geometry | 6 | 16% |
+| Math | 23 | 59% |
+| Array | 16 | 41% |
+| Bit Manipulation | 8 | 21% |
+| Geometry | 6 | 15% |
 | Dynamic Programming | 5 | 13% |
 | Hash Table | 5 | 13% |
-| String | 4 | 11% |
+| String | 5 | 13% |
+| Backtracking | 3 | 8% |
 | Number Theory | 3 | 8% |
-| Backtracking | 2 | 5% |
 | Enumeration | 2 | 5% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 15 |
-| [Backtracking](Topics/backtracking/) | 2 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 7 |
+| [Array](Topics/array/) | 16 |
+| [Backtracking](Topics/backtracking/) | 3 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 8 |
 | [Combinatorics](Topics/combinatorics/) | 1 |
 | [Depth-First Search](Topics/depth-first-search/) | 1 |
 | [Design](Topics/design/) | 1 |
@@ -71,6 +71,6 @@
 | [Sieve Theory](Topics/sieve-theory/) | 2 |
 | [Simulation](Topics/simulation/) | 2 |
 | [Sorting](Topics/sorting/) | 1 |
-| [String](Topics/string/) | 4 |
+| [String](Topics/string/) | 5 |
 | [Two Pointers](Topics/two-pointers/) | 1 |
 <!---LeetHub Summary End-->
