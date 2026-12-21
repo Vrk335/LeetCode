@@ -5,7 +5,7 @@
     "name": "Geometry",
     "tagId": "38"
   },
-  "updatedAt": "2026-12-21T11:18:13.947Z",
+  "updatedAt": "2026-12-21T11:19:28.310Z",
   "problems": [
     {
       "frontendId": "149",
@@ -104,6 +104,26 @@
           "path": "0883-projection-area-of-3d-shapes/0883-projection-area-of-3d-shapes.java",
           "sha": "c724a43f6601de64cea813d3b3e6eaa7701bc47e",
           "lastSyncedAt": "2026-12-21T10:51:45.706Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1401",
+      "title": "Circle and Rectangle Overlapping",
+      "slug": "circle-and-rectangle-overlapping",
+      "problemName": "1401-circle-and-rectangle-overlapping",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/circle-and-rectangle-overlapping/",
+      "folderPath": "1401-circle-and-rectangle-overlapping/",
+      "readmePath": "1401-circle-and-rectangle-overlapping/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1401-circle-and-rectangle-overlapping.java",
+          "path": "1401-circle-and-rectangle-overlapping/1401-circle-and-rectangle-overlapping.java",
+          "sha": "c51fa2f4d560631b204696dc67f7ddc7742fbf46",
+          "lastSyncedAt": "2026-12-21T11:19:28.310Z"
         }
       ]
     }
