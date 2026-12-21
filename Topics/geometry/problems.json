@@ -5,8 +5,28 @@
     "name": "Geometry",
     "tagId": "38"
   },
-  "updatedAt": "2026-12-21T10:51:45.706Z",
+  "updatedAt": "2026-12-21T10:52:39.937Z",
   "problems": [
+    {
+      "frontendId": "812",
+      "title": "Largest Triangle Area",
+      "slug": "largest-triangle-area",
+      "problemName": "0812-largest-triangle-area",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/largest-triangle-area/",
+      "folderPath": "0812-largest-triangle-area/",
+      "readmePath": "0812-largest-triangle-area/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0812-largest-triangle-area.java",
+          "path": "0812-largest-triangle-area/0812-largest-triangle-area.java",
+          "sha": "49d704ffbf5a21f57219399ae09c2c826c0fcc36",
+          "lastSyncedAt": "2026-12-21T10:52:39.937Z"
+        }
+      ]
+    },
     {
       "frontendId": "883",
       "title": "Projection Area of 3D Shapes",
