@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-21T05:12:29.950Z",
+  "updatedAt": "2026-12-21T05:12:33.736Z",
   "problems": [
     {
       "frontendId": "7",
@@ -104,6 +104,26 @@
           "path": "1015-smallest-integer-divisible-by-k/1015-smallest-integer-divisible-by-k.java",
           "sha": "b165edbeb1798a3d2f8400c671d7ab865ae5700c",
           "lastSyncedAt": "2026-12-21T05:11:52.150Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2485",
+      "title": "Find the Pivot Integer",
+      "slug": "find-the-pivot-integer",
+      "problemName": "2485-find-the-pivot-integer",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-pivot-integer/",
+      "folderPath": "2485-find-the-pivot-integer/",
+      "readmePath": "2485-find-the-pivot-integer/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2485-find-the-pivot-integer.java",
+          "path": "LeetCode/2485-find-the-pivot-integer/2485-find-the-pivot-integer.java",
+          "sha": "f836b277ee0ad1a51e35dc8ee9cccdcc4c87f1b4",
+          "lastSyncedAt": "2026-12-21T05:12:33.736Z"
         }
       ]
     }
