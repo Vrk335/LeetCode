@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-21T10:53:40.378Z",
+  "updatedAt": "2026-12-21T10:55:17.694Z",
   "problems": [
     {
       "frontendId": "7",
@@ -144,6 +144,26 @@
           "path": "0204-count-primes/0204-count-primes.java",
           "sha": "30ede800d7c886fddd447cb86f4d25b2192eea75",
           "lastSyncedAt": "2026-12-21T10:46:09.560Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "223",
+      "title": "Rectangle Area",
+      "slug": "rectangle-area",
+      "problemName": "0223-rectangle-area",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/rectangle-area/",
+      "folderPath": "0223-rectangle-area/",
+      "readmePath": "0223-rectangle-area/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0223-rectangle-area.java",
+          "path": "0223-rectangle-area/0223-rectangle-area.java",
+          "sha": "b81c25cd40033e4a188c742ecb2f96d54d5f5ddd",
+          "lastSyncedAt": "2026-12-21T10:55:17.694Z"
         }
       ]
     },
