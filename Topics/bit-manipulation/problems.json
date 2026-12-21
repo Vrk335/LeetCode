@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-21T11:13:53.470Z",
+  "updatedAt": "2026-12-21T11:20:47.338Z",
   "problems": [
     {
       "frontendId": "89",
@@ -124,6 +124,26 @@
           "path": "LeetCode/1342-number-of-steps-to-reduce-a-number-to-zero/1342-number-of-steps-to-reduce-a-number-to-zero.java",
           "sha": "753bf2bd5a32366b5ef2dde09f0aba371441bd2d",
           "lastSyncedAt": "2026-12-21T05:13:28.253Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2433",
+      "title": "Find The Original Array of Prefix Xor",
+      "slug": "find-the-original-array-of-prefix-xor",
+      "problemName": "2433-find-the-original-array-of-prefix-xor",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-original-array-of-prefix-xor/",
+      "folderPath": "2433-find-the-original-array-of-prefix-xor/",
+      "readmePath": "2433-find-the-original-array-of-prefix-xor/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2433-find-the-original-array-of-prefix-xor.java",
+          "path": "2433-find-the-original-array-of-prefix-xor/2433-find-the-original-array-of-prefix-xor.java",
+          "sha": "6bed4ad5cb4e6abfa628fb861a4bbbd17967e68c",
+          "lastSyncedAt": "2026-12-21T11:20:47.338Z"
         }
       ]
     }
