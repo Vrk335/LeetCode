@@ -5,7 +5,7 @@
     "name": "Sieve Theory",
     "tagId": "122048"
   },
-  "updatedAt": "2026-12-21T10:46:09.560Z",
+  "updatedAt": "2026-12-21T10:48:09.866Z",
   "problems": [
     {
       "frontendId": "204",
@@ -24,6 +24,26 @@
           "path": "0204-count-primes/0204-count-primes.java",
           "sha": "30ede800d7c886fddd447cb86f4d25b2192eea75",
           "lastSyncedAt": "2026-12-21T10:46:09.560Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2523",
+      "title": "Closest Prime Numbers in Range",
+      "slug": "closest-prime-numbers-in-range",
+      "problemName": "2523-closest-prime-numbers-in-range",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/closest-prime-numbers-in-range/",
+      "folderPath": "2523-closest-prime-numbers-in-range/",
+      "readmePath": "2523-closest-prime-numbers-in-range/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2523-closest-prime-numbers-in-range.java",
+          "path": "2523-closest-prime-numbers-in-range/2523-closest-prime-numbers-in-range.java",
+          "sha": "30d31abbfdbf3a918523680b1779c669d5b61ea3",
+          "lastSyncedAt": "2026-12-21T10:48:09.866Z"
         }
       ]
     }
