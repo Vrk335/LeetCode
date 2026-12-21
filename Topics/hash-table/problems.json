@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-21T05:13:47.463Z",
+  "updatedAt": "2026-12-21T10:53:40.378Z",
   "problems": [
     {
       "frontendId": "1",
@@ -44,6 +44,26 @@
           "path": "LeetCode/0013-roman-to-integer/0013-roman-to-integer.java",
           "sha": "4595abe0316e072d6dbd990b21bc6b37cce17fcf",
           "lastSyncedAt": "2026-12-21T05:12:55.533Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "149",
+      "title": "Max Points on a Line",
+      "slug": "max-points-on-a-line",
+      "problemName": "0149-max-points-on-a-line",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/max-points-on-a-line/",
+      "folderPath": "0149-max-points-on-a-line/",
+      "readmePath": "0149-max-points-on-a-line/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0149-max-points-on-a-line.java",
+          "path": "0149-max-points-on-a-line/0149-max-points-on-a-line.java",
+          "sha": "f943e0e1a15237c87f6541a563787d2827e979df",
+          "lastSyncedAt": "2026-12-21T10:53:40.378Z"
         }
       ]
     },
