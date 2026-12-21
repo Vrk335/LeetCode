@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T11:15:28.237Z",
+  "updatedAt": "2026-12-21T11:20:47.338Z",
   "problems": [
     {
       "frontendId": "1",
@@ -264,6 +264,26 @@
           "path": "LeetCode/2256-minimum-average-difference/2256-minimum-average-difference.java",
           "sha": "9e48a558aa185267859204089ccdcd61c6d0601b",
           "lastSyncedAt": "2026-12-21T05:12:49.902Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2433",
+      "title": "Find The Original Array of Prefix Xor",
+      "slug": "find-the-original-array-of-prefix-xor",
+      "problemName": "2433-find-the-original-array-of-prefix-xor",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-original-array-of-prefix-xor/",
+      "folderPath": "2433-find-the-original-array-of-prefix-xor/",
+      "readmePath": "2433-find-the-original-array-of-prefix-xor/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2433-find-the-original-array-of-prefix-xor.java",
+          "path": "2433-find-the-original-array-of-prefix-xor/2433-find-the-original-array-of-prefix-xor.java",
+          "sha": "6bed4ad5cb4e6abfa628fb861a4bbbd17967e68c",
+          "lastSyncedAt": "2026-12-21T11:20:47.338Z"
         }
       ]
     },
