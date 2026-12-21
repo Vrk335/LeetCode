@@ -5,7 +5,7 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-12-21T11:16:41.489Z",
+  "updatedAt": "2026-12-21T11:22:14.120Z",
   "problems": [
     {
       "frontendId": "77",
@@ -44,6 +44,26 @@
           "path": "0089-gray-code/0089-gray-code.java",
           "sha": "e0424dff9a2907ddf78cfc6c6827e58ae1b43550",
           "lastSyncedAt": "2026-12-21T11:11:02.683Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1239",
+      "title": "Maximum Length of a Concatenated String with Unique Characters",
+      "slug": "maximum-length-of-a-concatenated-string-with-unique-characters",
+      "problemName": "1239-maximum-length-of-a-concatenated-string-with-unique-characters",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-length-of-a-concatenated-string-with-unique-characters/",
+      "folderPath": "1239-maximum-length-of-a-concatenated-string-with-unique-characters/",
+      "readmePath": "1239-maximum-length-of-a-concatenated-string-with-unique-characters/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1239-maximum-length-of-a-concatenated-string-with-unique-characters.java",
+          "path": "1239-maximum-length-of-a-concatenated-string-with-unique-characters/1239-maximum-length-of-a-concatenated-string-with-unique-characters.java",
+          "sha": "383c11ec6d872be8f6542664868c5291f32a9b75",
+          "lastSyncedAt": "2026-12-21T11:22:14.120Z"
         }
       ]
     }
