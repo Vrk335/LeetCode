@@ -5,8 +5,28 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-21T05:13:28.253Z",
+  "updatedAt": "2026-12-21T11:03:52.149Z",
   "problems": [
+    {
+      "frontendId": "191",
+      "title": "Number of 1 Bits",
+      "slug": "number-of-1-bits",
+      "problemName": "0191-number-of-1-bits",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-1-bits/",
+      "folderPath": "0191-number-of-1-bits/",
+      "readmePath": "0191-number-of-1-bits/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0191-number-of-1-bits.java",
+          "path": "0191-number-of-1-bits/0191-number-of-1-bits.java",
+          "sha": "caa4985b16ad7dc561fbe0821e9d292094111cb4",
+          "lastSyncedAt": "2026-12-21T11:03:52.149Z"
+        }
+      ]
+    },
     {
       "frontendId": "1342",
       "title": "Number of Steps to Reduce a Number to Zero",
