@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-21T11:11:02.683Z",
+  "updatedAt": "2026-12-21T11:12:38.714Z",
   "problems": [
     {
       "frontendId": "7",
@@ -184,6 +184,26 @@
           "path": "0223-rectangle-area/0223-rectangle-area.java",
           "sha": "b81c25cd40033e4a188c742ecb2f96d54d5f5ddd",
           "lastSyncedAt": "2026-12-21T10:55:17.694Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "233",
+      "title": "Number of Digit One",
+      "slug": "number-of-digit-one",
+      "problemName": "0233-number-of-digit-one",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-digit-one/",
+      "folderPath": "0233-number-of-digit-one/",
+      "readmePath": "0233-number-of-digit-one/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0233-number-of-digit-one.java",
+          "path": "0233-number-of-digit-one/0233-number-of-digit-one.java",
+          "sha": "8f564eddc5fffca729aa49abb43f0a51473a11d8",
+          "lastSyncedAt": "2026-12-21T11:12:38.714Z"
         }
       ]
     },
