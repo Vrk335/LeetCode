@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-21T10:55:17.694Z",
+  "updatedAt": "2026-12-21T11:07:58.562Z",
   "problems": [
     {
       "frontendId": "7",
@@ -184,6 +184,26 @@
           "path": "LeetCode/0263-ugly-number/0263-ugly-number.java",
           "sha": "c05cced6fff895b3d2325d3a776d826ef612336f",
           "lastSyncedAt": "2026-12-21T05:12:04.155Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "371",
+      "title": "Sum of Two Integers",
+      "slug": "sum-of-two-integers",
+      "problemName": "0371-sum-of-two-integers",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-two-integers/",
+      "folderPath": "0371-sum-of-two-integers/",
+      "readmePath": "0371-sum-of-two-integers/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0371-sum-of-two-integers.java",
+          "path": "0371-sum-of-two-integers/0371-sum-of-two-integers.java",
+          "sha": "70d1ddcd957428695ba1a5646b99739f194e2d34",
+          "lastSyncedAt": "2026-12-21T11:07:58.562Z"
         }
       ]
     },
