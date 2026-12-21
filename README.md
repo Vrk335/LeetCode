@@ -5,7 +5,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 18 | 9 | 5 | 4 |
+| 19 | 10 | 5 | 4 |
 
 ## Activity
 
@@ -20,31 +20,31 @@
 | 2026-12-11 | 1 |
 | 2026-12-14 | 5 |
 | 2026-12-17 | 1 |
-| 2026-12-21 | 2 |
+| 2026-12-21 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Math | 10 | 56% |
-| Array | 6 | 33% |
-| String | 4 | 22% |
-| Hash Table | 3 | 17% |
-| Dynamic Programming | 2 | 11% |
+| Math | 10 | 53% |
+| Array | 7 | 37% |
+| String | 4 | 21% |
+| Dynamic Programming | 3 | 16% |
+| Hash Table | 3 | 16% |
 | Prefix Sum | 2 | 11% |
-| Bit Manipulation | 1 | 6% |
-| Depth-First Search | 1 | 6% |
-| Enumeration | 1 | 6% |
-| Eulerian Circuit | 1 | 6% |
+| Bit Manipulation | 1 | 5% |
+| Depth-First Search | 1 | 5% |
+| Enumeration | 1 | 5% |
+| Eulerian Circuit | 1 | 5% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 6 |
+| [Array](Topics/array/) | 7 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 1 |
 | [Depth-First Search](Topics/depth-first-search/) | 1 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 1 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 2 |
 | [Enumeration](Topics/enumeration/) | 1 |
 | [Eulerian Circuit](Topics/eulerian-circuit/) | 1 |
 | [Eulerian Path](Topics/eulerian-path/) | 1 |
