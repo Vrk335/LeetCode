@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-21T11:04:58.605Z",
+  "updatedAt": "2026-12-21T11:07:58.562Z",
   "problems": [
     {
       "frontendId": "136",
@@ -44,6 +44,26 @@
           "path": "0191-number-of-1-bits/0191-number-of-1-bits.java",
           "sha": "caa4985b16ad7dc561fbe0821e9d292094111cb4",
           "lastSyncedAt": "2026-12-21T11:03:52.149Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "371",
+      "title": "Sum of Two Integers",
+      "slug": "sum-of-two-integers",
+      "problemName": "0371-sum-of-two-integers",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-two-integers/",
+      "folderPath": "0371-sum-of-two-integers/",
+      "readmePath": "0371-sum-of-two-integers/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0371-sum-of-two-integers.java",
+          "path": "0371-sum-of-two-integers/0371-sum-of-two-integers.java",
+          "sha": "70d1ddcd957428695ba1a5646b99739f194e2d34",
+          "lastSyncedAt": "2026-12-21T11:07:58.562Z"
         }
       ]
     },
