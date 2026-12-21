@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "backtracking",
+    "name": "Backtracking",
+    "tagId": "14"
+  },
+  "updatedAt": "2026-12-21T11:11:02.683Z",
+  "problems": [
+    {
+      "frontendId": "89",
+      "title": "Gray Code",
+      "slug": "gray-code",
+      "problemName": "0089-gray-code",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/gray-code/",
+      "folderPath": "0089-gray-code/",
+      "readmePath": "0089-gray-code/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0089-gray-code.java",
+          "path": "0089-gray-code/0089-gray-code.java",
+          "sha": "e0424dff9a2907ddf78cfc6c6827e58ae1b43550",
+          "lastSyncedAt": "2026-12-21T11:11:02.683Z"
+        }
+      ]
+    }
+  ]
+}
