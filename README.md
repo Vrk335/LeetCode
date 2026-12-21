@@ -5,7 +5,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 22 | 10 | 7 | 5 |
+| 23 | 10 | 8 | 5 |
 
 ## Activity
 
@@ -20,22 +20,22 @@
 | 2026-12-11 | 1 |
 | 2026-12-14 | 5 |
 | 2026-12-17 | 1 |
-| 2026-12-21 | 6 |
+| 2026-12-21 | 7 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Math | 13 | 59% |
-| Array | 8 | 36% |
-| Dynamic Programming | 4 | 18% |
-| String | 4 | 18% |
-| Hash Table | 3 | 14% |
+| Math | 14 | 61% |
+| Array | 8 | 35% |
+| Dynamic Programming | 4 | 17% |
+| String | 4 | 17% |
+| Hash Table | 3 | 13% |
 | Enumeration | 2 | 9% |
+| Number Theory | 2 | 9% |
 | Prefix Sum | 2 | 9% |
-| Bit Manipulation | 1 | 5% |
-| Combinatorics | 1 | 5% |
-| Depth-First Search | 1 | 5% |
+| Primality Test | 2 | 9% |
+| Prime Number Sieve | 2 | 9% |
 
 ## Topics
 
@@ -51,16 +51,16 @@
 | [Eulerian Path](Topics/eulerian-path/) | 1 |
 | [Graph Theory](Topics/graph/) | 1 |
 | [Hash Table](Topics/hash-table/) | 3 |
-| [Math](Topics/math/) | 13 |
+| [Math](Topics/math/) | 14 |
 | [Matrix](Topics/matrix/) | 1 |
-| [Number Theory](Topics/number-theory/) | 1 |
+| [Number Theory](Topics/number-theory/) | 2 |
 | [Pigeonhole Principle](Topics/pigeonhole-principle/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 2 |
-| [Primality Test](Topics/primality-test/) | 1 |
-| [Prime Number Sieve](Topics/prime-number-sieve/) | 1 |
+| [Primality Test](Topics/primality-test/) | 2 |
+| [Prime Number Sieve](Topics/prime-number-sieve/) | 2 |
 | [Recursion](Topics/recursion/) | 1 |
 | [Semi-Eulerian Graph](Topics/semi-eulerian-graph/) | 1 |
-| [Sieve Theory](Topics/sieve-theory/) | 1 |
+| [Sieve Theory](Topics/sieve-theory/) | 2 |
 | [Simulation](Topics/simulation/) | 1 |
 | [Sorting](Topics/sorting/) | 1 |
 | [String](Topics/string/) | 4 |
