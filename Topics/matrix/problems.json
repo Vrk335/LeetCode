@@ -5,8 +5,28 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-21T05:12:08.134Z",
+  "updatedAt": "2026-12-21T10:51:45.706Z",
   "problems": [
+    {
+      "frontendId": "883",
+      "title": "Projection Area of 3D Shapes",
+      "slug": "projection-area-of-3d-shapes",
+      "problemName": "0883-projection-area-of-3d-shapes",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/projection-area-of-3d-shapes/",
+      "folderPath": "0883-projection-area-of-3d-shapes/",
+      "readmePath": "0883-projection-area-of-3d-shapes/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0883-projection-area-of-3d-shapes.java",
+          "path": "0883-projection-area-of-3d-shapes/0883-projection-area-of-3d-shapes.java",
+          "sha": "c724a43f6601de64cea813d3b3e6eaa7701bc47e",
+          "lastSyncedAt": "2026-12-21T10:51:45.706Z"
+        }
+      ]
+    },
     {
       "frontendId": "2088",
       "title": "Count Fertile Pyramids in a Land",
