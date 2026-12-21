@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-21T10:42:27.257Z",
+  "updatedAt": "2026-12-21T10:43:43.720Z",
   "problems": [
     {
       "frontendId": "118",
@@ -24,6 +24,26 @@
           "path": "0118-pascals-triangle/0118-pascals-triangle.java",
           "sha": "f71063c40900d027afdd9402fd83b73f51103b26",
           "lastSyncedAt": "2026-12-21T10:42:27.257Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1866",
+      "title": "Number of Ways to Rearrange Sticks With K Sticks Visible",
+      "slug": "number-of-ways-to-rearrange-sticks-with-k-sticks-visible",
+      "problemName": "1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-ways-to-rearrange-sticks-with-k-sticks-visible/",
+      "folderPath": "1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible/",
+      "readmePath": "1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible.java",
+          "path": "1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible/1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible.java",
+          "sha": "6fc23d18910398b7329b1f0f89afa1a506193533",
+          "lastSyncedAt": "2026-12-21T10:43:43.720Z"
         }
       ]
     },
