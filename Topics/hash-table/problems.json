@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-21T10:53:40.378Z",
+  "updatedAt": "2026-12-21T11:15:28.237Z",
   "problems": [
     {
       "frontendId": "1",
@@ -84,6 +84,26 @@
           "path": "1015-smallest-integer-divisible-by-k/1015-smallest-integer-divisible-by-k.java",
           "sha": "b165edbeb1798a3d2f8400c671d7ab865ae5700c",
           "lastSyncedAt": "2026-12-21T05:11:52.150Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2043",
+      "title": "Simple Bank System",
+      "slug": "simple-bank-system",
+      "problemName": "2043-simple-bank-system",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/simple-bank-system/",
+      "folderPath": "2043-simple-bank-system/",
+      "readmePath": "2043-simple-bank-system/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2043-simple-bank-system.java",
+          "path": "2043-simple-bank-system/2043-simple-bank-system.java",
+          "sha": "86d4e79a5d9542b7c59378f95515edbeec16e328",
+          "lastSyncedAt": "2026-12-21T11:15:28.237Z"
         }
       ]
     }
