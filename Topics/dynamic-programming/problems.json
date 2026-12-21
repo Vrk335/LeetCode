@@ -5,8 +5,28 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-21T05:12:08.134Z",
+  "updatedAt": "2026-12-21T10:42:27.257Z",
   "problems": [
+    {
+      "frontendId": "118",
+      "title": "Pascal's Triangle",
+      "slug": "pascals-triangle",
+      "problemName": "0118-pascals-triangle",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/pascals-triangle/",
+      "folderPath": "0118-pascals-triangle/",
+      "readmePath": "0118-pascals-triangle/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0118-pascals-triangle.java",
+          "path": "0118-pascals-triangle/0118-pascals-triangle.java",
+          "sha": "f71063c40900d027afdd9402fd83b73f51103b26",
+          "lastSyncedAt": "2026-12-21T10:42:27.257Z"
+        }
+      ]
+    },
     {
       "frontendId": "2088",
       "title": "Count Fertile Pyramids in a Land",
