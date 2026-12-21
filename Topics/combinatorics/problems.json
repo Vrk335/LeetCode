@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "combinatorics",
+    "name": "Combinatorics",
+    "tagId": "61056"
+  },
+  "updatedAt": "2026-12-21T10:43:43.720Z",
+  "problems": [
+    {
+      "frontendId": "1866",
+      "title": "Number of Ways to Rearrange Sticks With K Sticks Visible",
+      "slug": "number-of-ways-to-rearrange-sticks-with-k-sticks-visible",
+      "problemName": "1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-ways-to-rearrange-sticks-with-k-sticks-visible/",
+      "folderPath": "1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible/",
+      "readmePath": "1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible.java",
+          "path": "1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible/1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible.java",
+          "sha": "6fc23d18910398b7329b1f0f89afa1a506193533",
+          "lastSyncedAt": "2026-12-21T10:43:43.720Z"
+        }
+      ]
+    }
+  ]
+}
