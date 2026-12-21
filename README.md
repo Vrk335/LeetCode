@@ -5,7 +5,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 32 | 14 | 11 | 7 |
+| 33 | 14 | 12 | 7 |
 
 ## Activity
 
@@ -20,19 +20,19 @@
 | 2026-12-11 | 1 |
 | 2026-12-14 | 5 |
 | 2026-12-17 | 1 |
-| 2026-12-21 | 16 |
+| 2026-12-21 | 17 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Math | 21 | 66% |
-| Array | 12 | 38% |
-| Bit Manipulation | 5 | 16% |
-| Dynamic Programming | 5 | 16% |
-| Geometry | 4 | 13% |
-| Hash Table | 4 | 13% |
-| String | 4 | 13% |
+| Math | 21 | 64% |
+| Array | 13 | 39% |
+| Bit Manipulation | 6 | 18% |
+| Dynamic Programming | 5 | 15% |
+| Geometry | 4 | 12% |
+| Hash Table | 4 | 12% |
+| String | 4 | 12% |
 | Enumeration | 2 | 6% |
 | Matrix | 2 | 6% |
 | Number Theory | 2 | 6% |
@@ -41,9 +41,9 @@
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 12 |
+| [Array](Topics/array/) | 13 |
 | [Backtracking](Topics/backtracking/) | 1 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 5 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 6 |
 | [Combinatorics](Topics/combinatorics/) | 1 |
 | [Depth-First Search](Topics/depth-first-search/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 1 |
