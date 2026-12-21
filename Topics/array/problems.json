@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T10:42:27.257Z",
+  "updatedAt": "2026-12-21T10:46:09.560Z",
   "problems": [
     {
       "frontendId": "1",
@@ -44,6 +44,26 @@
           "path": "0118-pascals-triangle/0118-pascals-triangle.java",
           "sha": "f71063c40900d027afdd9402fd83b73f51103b26",
           "lastSyncedAt": "2026-12-21T10:42:27.257Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "204",
+      "title": "Count Primes",
+      "slug": "count-primes",
+      "problemName": "0204-count-primes",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-primes/",
+      "folderPath": "0204-count-primes/",
+      "readmePath": "0204-count-primes/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0204-count-primes.java",
+          "path": "0204-count-primes/0204-count-primes.java",
+          "sha": "30ede800d7c886fddd447cb86f4d25b2192eea75",
+          "lastSyncedAt": "2026-12-21T10:46:09.560Z"
         }
       ]
     },
