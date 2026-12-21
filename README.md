@@ -5,7 +5,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 26 | 12 | 8 | 6 |
+| 27 | 12 | 9 | 6 |
 
 ## Activity
 
@@ -20,22 +20,22 @@
 | 2026-12-11 | 1 |
 | 2026-12-14 | 5 |
 | 2026-12-17 | 1 |
-| 2026-12-21 | 10 |
+| 2026-12-21 | 11 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Math | 17 | 65% |
-| Array | 11 | 42% |
+| Math | 18 | 67% |
+| Array | 11 | 41% |
 | Dynamic Programming | 4 | 15% |
+| Geometry | 4 | 15% |
 | Hash Table | 4 | 15% |
 | String | 4 | 15% |
-| Geometry | 3 | 12% |
-| Enumeration | 2 | 8% |
-| Matrix | 2 | 8% |
-| Number Theory | 2 | 8% |
-| Prefix Sum | 2 | 8% |
+| Enumeration | 2 | 7% |
+| Matrix | 2 | 7% |
+| Number Theory | 2 | 7% |
+| Prefix Sum | 2 | 7% |
 
 ## Topics
 
@@ -50,11 +50,11 @@
 | [Euclidean Algorithm](Topics/euclidean-algorithm/) | 1 |
 | [Eulerian Circuit](Topics/eulerian-circuit/) | 1 |
 | [Eulerian Path](Topics/eulerian-path/) | 1 |
-| [Geometry](Topics/geometry/) | 3 |
+| [Geometry](Topics/geometry/) | 4 |
 | [Graph Theory](Topics/graph/) | 1 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Hash Table](Topics/hash-table/) | 4 |
-| [Math](Topics/math/) | 17 |
+| [Math](Topics/math/) | 18 |
 | [Matrix](Topics/matrix/) | 2 |
 | [Number Theory](Topics/number-theory/) | 2 |
 | [Pigeonhole Principle](Topics/pigeonhole-principle/) | 1 |
