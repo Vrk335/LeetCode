@@ -5,7 +5,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 27 | 12 | 9 | 6 |
+| 28 | 13 | 9 | 6 |
 
 ## Activity
 
@@ -20,31 +20,32 @@
 | 2026-12-11 | 1 |
 | 2026-12-14 | 5 |
 | 2026-12-17 | 1 |
-| 2026-12-21 | 11 |
+| 2026-12-21 | 12 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Math | 18 | 67% |
-| Array | 11 | 41% |
-| Dynamic Programming | 4 | 15% |
-| Geometry | 4 | 15% |
-| Hash Table | 4 | 15% |
-| String | 4 | 15% |
+| Math | 18 | 64% |
+| Array | 11 | 39% |
+| Dynamic Programming | 4 | 14% |
+| Geometry | 4 | 14% |
+| Hash Table | 4 | 14% |
+| String | 4 | 14% |
+| Bit Manipulation | 2 | 7% |
 | Enumeration | 2 | 7% |
 | Matrix | 2 | 7% |
 | Number Theory | 2 | 7% |
-| Prefix Sum | 2 | 7% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
 | [Array](Topics/array/) | 11 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 1 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 2 |
 | [Combinatorics](Topics/combinatorics/) | 1 |
 | [Depth-First Search](Topics/depth-first-search/) | 1 |
+| [Divide and Conquer](Topics/divide-and-conquer/) | 1 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 3 |
 | [Enumeration](Topics/enumeration/) | 2 |
 | [Euclidean Algorithm](Topics/euclidean-algorithm/) | 1 |
