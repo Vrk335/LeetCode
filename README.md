@@ -5,13 +5,13 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 16 | 9 | 5 | 2 |
+| 18 | 9 | 5 | 4 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 0 days | 1 days | 5 |
+| 1 days | 1 days | 6 |
 
 | Date | Problems |
 | --- | ---: |
@@ -20,19 +20,20 @@
 | 2026-12-11 | 1 |
 | 2026-12-14 | 5 |
 | 2026-12-17 | 1 |
+| 2026-12-21 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Math | 9 | 56% |
-| Array | 6 | 38% |
-| Hash Table | 3 | 19% |
-| String | 3 | 19% |
-| Prefix Sum | 2 | 13% |
+| Math | 10 | 56% |
+| Array | 6 | 33% |
+| String | 4 | 22% |
+| Hash Table | 3 | 17% |
+| Dynamic Programming | 2 | 11% |
+| Prefix Sum | 2 | 11% |
 | Bit Manipulation | 1 | 6% |
 | Depth-First Search | 1 | 6% |
-| Dynamic Programming | 1 | 6% |
 | Enumeration | 1 | 6% |
 | Eulerian Circuit | 1 | 6% |
 
@@ -49,13 +50,14 @@
 | [Eulerian Path](Topics/eulerian-path/) | 1 |
 | [Graph Theory](Topics/graph/) | 1 |
 | [Hash Table](Topics/hash-table/) | 3 |
-| [Math](Topics/math/) | 9 |
+| [Math](Topics/math/) | 10 |
 | [Matrix](Topics/matrix/) | 1 |
 | [Pigeonhole Principle](Topics/pigeonhole-principle/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 2 |
+| [Recursion](Topics/recursion/) | 1 |
 | [Semi-Eulerian Graph](Topics/semi-eulerian-graph/) | 1 |
 | [Simulation](Topics/simulation/) | 1 |
 | [Sorting](Topics/sorting/) | 1 |
-| [String](Topics/string/) | 3 |
+| [String](Topics/string/) | 4 |
 | [Two Pointers](Topics/two-pointers/) | 1 |
 <!---LeetHub Summary End-->
