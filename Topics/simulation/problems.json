@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-21T05:13:36.713Z",
+  "updatedAt": "2026-12-21T11:15:28.237Z",
   "problems": [
     {
       "frontendId": "412",
@@ -24,6 +24,26 @@
           "path": "LeetCode/0412-fizz-buzz/0412-fizz-buzz.java",
           "sha": "74fe85e772f2cbb5cf07641588a97c165e86306b",
           "lastSyncedAt": "2026-12-21T05:13:36.713Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2043",
+      "title": "Simple Bank System",
+      "slug": "simple-bank-system",
+      "problemName": "2043-simple-bank-system",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/simple-bank-system/",
+      "folderPath": "2043-simple-bank-system/",
+      "readmePath": "2043-simple-bank-system/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2043-simple-bank-system.java",
+          "path": "2043-simple-bank-system/2043-simple-bank-system.java",
+          "sha": "86d4e79a5d9542b7c59378f95515edbeec16e328",
+          "lastSyncedAt": "2026-12-21T11:15:28.237Z"
         }
       ]
     }
