@@ -5,7 +5,7 @@
     "name": "Geometry",
     "tagId": "38"
   },
-  "updatedAt": "2026-12-21T10:55:17.694Z",
+  "updatedAt": "2026-12-21T11:18:13.947Z",
   "problems": [
     {
       "frontendId": "149",
@@ -64,6 +64,26 @@
           "path": "0812-largest-triangle-area/0812-largest-triangle-area.java",
           "sha": "49d704ffbf5a21f57219399ae09c2c826c0fcc36",
           "lastSyncedAt": "2026-12-21T10:52:39.937Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "858",
+      "title": "Mirror Reflection",
+      "slug": "mirror-reflection",
+      "problemName": "0858-mirror-reflection",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/mirror-reflection/",
+      "folderPath": "0858-mirror-reflection/",
+      "readmePath": "0858-mirror-reflection/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0858-mirror-reflection.java",
+          "path": "0858-mirror-reflection/0858-mirror-reflection.java",
+          "sha": "13ad312d97091496bba2190f80c3292767da4a8d",
+          "lastSyncedAt": "2026-12-21T11:18:13.947Z"
         }
       ]
     },
