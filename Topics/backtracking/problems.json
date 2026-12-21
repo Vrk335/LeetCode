@@ -5,8 +5,28 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-12-21T11:11:02.683Z",
+  "updatedAt": "2026-12-21T11:16:41.489Z",
   "problems": [
+    {
+      "frontendId": "77",
+      "title": "Combinations",
+      "slug": "combinations",
+      "problemName": "0077-combinations",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/combinations/",
+      "folderPath": "0077-combinations/",
+      "readmePath": "0077-combinations/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0077-combinations.java",
+          "path": "0077-combinations/0077-combinations.java",
+          "sha": "b96b9527253f9d9b780bde5f94af39e2fc3dce91",
+          "lastSyncedAt": "2026-12-21T11:16:41.489Z"
+        }
+      ]
+    },
     {
       "frontendId": "89",
       "title": "Gray Code",
