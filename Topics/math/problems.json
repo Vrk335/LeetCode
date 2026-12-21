@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-21T10:52:39.937Z",
+  "updatedAt": "2026-12-21T10:53:40.378Z",
   "problems": [
     {
       "frontendId": "7",
@@ -84,6 +84,26 @@
           "path": "0060-permutation-sequence/0060-permutation-sequence.java",
           "sha": "1999d8149279ef42f001d0ea2f0139986b49eace",
           "lastSyncedAt": "2026-12-21T10:41:27.725Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "149",
+      "title": "Max Points on a Line",
+      "slug": "max-points-on-a-line",
+      "problemName": "0149-max-points-on-a-line",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/max-points-on-a-line/",
+      "folderPath": "0149-max-points-on-a-line/",
+      "readmePath": "0149-max-points-on-a-line/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0149-max-points-on-a-line.java",
+          "path": "0149-max-points-on-a-line/0149-max-points-on-a-line.java",
+          "sha": "f943e0e1a15237c87f6541a563787d2827e979df",
+          "lastSyncedAt": "2026-12-21T10:53:40.378Z"
         }
       ]
     },
