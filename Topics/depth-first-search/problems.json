@@ -5,8 +5,28 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-21T05:13:05.279Z",
+  "updatedAt": "2026-12-25T05:10:40.099Z",
   "problems": [
+    {
+      "frontendId": "672",
+      "title": "Bulb Switcher II",
+      "slug": "bulb-switcher-ii",
+      "problemName": "0672-bulb-switcher-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/bulb-switcher-ii/",
+      "folderPath": "0672-bulb-switcher-ii/",
+      "readmePath": "0672-bulb-switcher-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0672-bulb-switcher-ii.java",
+          "path": "0672-bulb-switcher-ii/0672-bulb-switcher-ii.java",
+          "sha": "6949b36943adba7820d091b58abe7aae7f465d7b",
+          "lastSyncedAt": "2026-12-25T05:10:40.099Z"
+        }
+      ]
+    },
     {
       "frontendId": "2097",
       "title": "Valid Arrangement of Pairs",
