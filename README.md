@@ -5,13 +5,13 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 39 | 14 | 18 | 7 |
+| 40 | 14 | 19 | 7 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 1 days | 6 |
+| 1 days | 1 days | 7 |
 
 | Date | Problems |
 | --- | ---: |
@@ -21,21 +21,22 @@
 | 2026-12-14 | 5 |
 | 2026-12-17 | 1 |
 | 2026-12-21 | 23 |
+| 2026-12-25 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Math | 23 | 59% |
-| Array | 16 | 41% |
-| Bit Manipulation | 8 | 21% |
+| Math | 24 | 60% |
+| Array | 16 | 40% |
+| Bit Manipulation | 9 | 23% |
 | Geometry | 6 | 15% |
 | Dynamic Programming | 5 | 13% |
 | Hash Table | 5 | 13% |
 | String | 5 | 13% |
 | Backtracking | 3 | 8% |
 | Number Theory | 3 | 8% |
-| Enumeration | 2 | 5% |
+| Depth-First Search | 2 | 5% |
 
 ## Topics
 
@@ -43,9 +44,10 @@
 | --- | ---: |
 | [Array](Topics/array/) | 16 |
 | [Backtracking](Topics/backtracking/) | 3 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 8 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 9 |
+| [Breadth-First Search](Topics/breadth-first-search/) | 1 |
 | [Combinatorics](Topics/combinatorics/) | 1 |
-| [Depth-First Search](Topics/depth-first-search/) | 1 |
+| [Depth-First Search](Topics/depth-first-search/) | 2 |
 | [Design](Topics/design/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 1 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 4 |
@@ -58,7 +60,7 @@
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 2 |
 | [Hash Table](Topics/hash-table/) | 5 |
 | [Least Common Multiple](Topics/least-common-multiple/) | 1 |
-| [Math](Topics/math/) | 23 |
+| [Math](Topics/math/) | 24 |
 | [Matrix](Topics/matrix/) | 2 |
 | [Number Theory](Topics/number-theory/) | 3 |
 | [Pigeonhole Principle](Topics/pigeonhole-principle/) | 1 |
